@@ -1,0 +1,15 @@
+# Copy to arenadesk.properties (next to the jar) to change settings.
+# Without this file ArenaDesk starts in demo mode with sample data.
+
+# demo  = in-memory data, reset on every start
+# mysql = MySQL 8 / MariaDB 10.5+ (tables are created automatically)
+storage=demo
+
+db.url=jdbc:mariadb://localhost:3306/arenadesk?createDatabaseIfNotExist=true
+db.user=root
+db.password=
+
+venue.name=ArenaDesk Sports Centre
+# ISO 4217 code, e.g. USD, EUR, GBP, BDT
+currency=USD
+theme.dark=false
