@@ -57,9 +57,9 @@ public final class DemoData {
                 .stream().map(repos.facilities()::save).toList();
 
         LocalDate today = LocalDate.now(clock);
-        String[] names = {"Nadia Karim", "Arif Chowdhury", "Lena Fischer", "Omar Haddad", "Priya Nair",
-            "Daniel Okafor", "Mei Lin", "Rafael Souza", "Tanvir Ahmed", "Sofia Rossi", "Yusuf Demir",
-            "Hannah Miller", "Kenji Sato", "Ayesha Siddiqua", "Lucas Martin", "Fatima Zahra", "Ethan Brooks",
+        String[] names = {"Nadia Karim", "Arif Chowdhury", "Hannah Miller", "Tanvir Ahmed", "Oliver Smith",
+            "Ayesha Siddiqua", "Ethan Brooks", "Farhan Rahman", "Emily Clarke", "Sadia Islam", "James Wilson",
+            "Mehedi Hasan", "Lucy Bennett", "Nusrat Jahan", "Daniel Hughes", "Rakib Hossain", "Charlotte Evans",
             "Rina Das"};
         MembershipTier[] tiers = MembershipTier.values();
         Random rnd = new Random(42);

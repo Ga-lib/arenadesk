@@ -53,6 +53,12 @@ The UI is plain Java Swing with a **hand-built flat theme**: custom-painted comp
 |---|---|
 | ![Dashboard dark](docs/screenshots/dashboard-dark.png) | ![Schedule dark](docs/screenshots/schedule-dark.png) |
 
+## Download and run
+
+**[Download arenadesk.jar](https://github.com/Ga-lib/arenadesk/releases/latest/download/arenadesk.jar)** (latest release).
+Install Java 17 or newer, then double-click the file or run `java -jar arenadesk.jar`. It opens in demo mode
+with sample data. No database or setup needed.
+
 ## Quick start
 
 Requirements: **JDK 17+** and **Maven 3.8+**.
